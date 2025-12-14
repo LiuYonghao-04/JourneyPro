@@ -13,7 +13,7 @@ const viaPoints = computed(() => routeStore.viaPoints || [])
 const locating = ref(false)
 const panelCollapsed = ref(false)
 
-const MAPBOX_TOKEN = '11111.ex'
+const MAPBOX_TOKEN = 'MAPBOX_TOKEN_REDACTED'
 const VIA_STORAGE_KEY = 'jp_via_points'
 
 let fetchTimer = null
