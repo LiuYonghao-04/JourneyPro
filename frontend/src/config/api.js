@@ -1,10 +1,8 @@
-const fallbackOrigin = 'http://localhost:3001'
-
 const normalizeOrigin = (raw) => String(raw || '').trim().replace(/\/+$/, '')
 
 const envOrigin = normalizeOrigin(import.meta?.env?.VITE_API_BASE)
 
-export const API_ORIGIN = envOrigin || fallbackOrigin
+export const API_ORIGIN = envOrigin
 export const API_BASE = `${API_ORIGIN}/api`
 
 export const apiUrl = (path = '') => {

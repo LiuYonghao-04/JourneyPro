@@ -4,10 +4,13 @@
 node_modules/
 
 # =========================
-# Local DB / connection stuff
-# (You said: do not upload db)
+# Local DB data / connection stuff
+# Keep db/connect.js tracked because the app imports it, but do not upload
+# local database dumps or other private DB files.
 # =========================
-db/
+db/*
+!db/
+!db/connect.js
 
 # =========================
 # Environment variables

@@ -65,3 +65,15 @@ git log --oneline --graph --decorate --all
 
 If the old split repositories continue to change, future updates can be pulled
 into the matching directory with `git subtree pull`.
+
+## Deployment
+
+Docker Compose deployment files are included at the repository root.
+
+```bash
+cp .env.production.example .env
+docker compose up -d --build
+```
+
+See `deploy/README.md` for the full production checklist, required environment
+variables, database import notes, and OSRM options.
